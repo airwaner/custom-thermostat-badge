@@ -61,7 +61,7 @@ Le halo pulse en intensité et en blur, proportionnellement au pourcentage de ch
 1. Ouvrez **HACS** dans Home Assistant
 2. Cliquez sur **Frontend**
 3. Cliquez sur les **3 points** en haut à droite → **Custom repositories**
-4. Ajoutez l'URL : `https://github.com/votre-username/custom-thermostat-badge`
+4. Ajoutez l'URL : `https://github.com/airwaner/custom-thermostat-badge`
 5. Catégorie : **Lovelace**
 6. Cliquez sur **Ajouter**
 7. Recherchez **Custom Thermostat Badge** et cliquez sur **Télécharger**
