@@ -1,6 +1,6 @@
 # Custom Thermostat Badge
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+![Version](https://img.shields.io/badge/version-1.0.3-blue.svg)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Home Assistant](https://img.shields.io/badge/Home%20Assistant-2024.1.0+-orange.svg)
 
@@ -265,7 +265,7 @@ La carte est compatible avec tous les thermostats `climate.*` :
 
 ## 📝 Changelog
 
-### v1.0.0 (2025-11-14)
+### v1.0.3 (2025-11-14)
 
 - ✨ Version initiale
 - ✅ Rafraîchissement temps réel via subscribeEvents
@@ -294,12 +294,6 @@ MIT License - Voir le fichier [LICENSE](LICENSE) pour plus de détails.
 - [Versatile Thermostat](https://github.com/jmcollin78/versatile_thermostat) - Intégration thermostat avancée
 - [Home Assistant](https://www.home-assistant.io/) - Domotique open-source
 - La communauté Home Assistant
-
-## 📧 Support
-
-- 🐛 **Issues** : [GitHub Issues](https://github.com/votre-username/custom-thermostat-badge/issues)
-- 💬 **Forum** : [Community Forum](https://community.home-assistant.io/)
-- 📖 **Wiki** : [Documentation](https://github.com/votre-username/custom-thermostat-badge/wiki)
 
 ---
 
